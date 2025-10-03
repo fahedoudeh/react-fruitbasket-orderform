@@ -1,0 +1,78 @@
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.fruit-container {
+  display: flex;
+  align-items: center;
+  padding: 30px 40px;
+  border: 2px solid black;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  background-color: white;
+}
+
+.fruit-container h1 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.fruit-container button {
+  width: 50px;
+  height: 50px;
+  font-size: 28px;
+  background-color: #e8e8e8;
+  border: 2px solid #999;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0 15px;
+  flex-shrink: 0;
+}
+
+.fruit-container button:hover {
+  background-color: #d0d0d0;
+}
+
+.fruit-container h1:last-of-type {
+  font-size: 32px;
+  width: 50px;
+  min-width: 50px;
+  text-align: center;
+  flex: 0 0 50px;
+}
+
+.reset-button {
+  display: block;
+  width: 100%;
+  padding: 25px 40px;
+  font-size: 24px;
+  background-color: #e8e8e8;
+  border: 2px solid #999;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-top: 0;
+  box-sizing: border-box;
+}
+
+.reset-button:hover {
+  background-color: #d0d0d0;
+}
+#firstName {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 700px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+p {
+  color: red;
+  font-size: smaller;
+}
